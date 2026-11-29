@@ -1,6 +1,6 @@
 # gld-avro-swift
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
 From-scratch Apache Avro for Swift. Module `Avro`. Codegen CLI `gld-avrogen-swift`.
 
