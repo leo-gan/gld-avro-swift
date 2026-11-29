@@ -1,5 +1,7 @@
 # gld-avro-swift
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 Apache Avro for Swift, written in Swift. The package name is `gld-avro-swift`. The import module is `Avro`. The codegen tool is `gld-avrogen-swift`.
 
 The library encodes and decodes the Avro binary datum, Avro JSON, object container files, and single-object frames. Schemas come from `.avsc` JSON or `.avdl` IDL. There is no libavro dependency.
